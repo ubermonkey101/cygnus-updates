@@ -13,6 +13,16 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Cygnus: thirty, forty, sixty or a hundred and twenty</title>
+      <description>Twenty seven stream setups compared at thirty, forty, sixty and a hundred and twenty frames a second. What to keep, one change that could cut the delay, and what is not certain yet.</description>
+      <pubDate>Fri, 01 Jan 2027 15:00:00 -0800</pubDate>
+      <guid isPermaLink="false">cygnus-updates-003-frame-rates</guid>
+      <enclosure url="https://ubermonkey101.github.io/cygnus-updates/episodes/003-frame-rates.mp3" length="5330455" type="audio/mpeg" />
+      <itunes:duration>333</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cygnus: streams that fix their own stutter</title>
       <description>Cygnus now notices a stuttering stream and evens it out by itself. How it works, what the tests showed at sixty, forty and thirty frames a second, and two corrections to episode one.</description>
       <pubDate>Thu, 31 Dec 2026 14:00:00 -0800</pubDate>
